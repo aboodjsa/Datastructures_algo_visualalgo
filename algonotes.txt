@@ -1,0 +1,131 @@
+Data Structures and Algorithms
+
+I used this platform to learn about data structures and algorithms: https://visualgo.net/en%C2%A0
+I tested and tried the interactive schemes of each data structure and sorting algorithms.
+
+
+Here are the data structures and sorting algorithms that I learned about, not familiar with
+and still mastering:
+
+
+Data Structures
+Basic Data Structures (Easier to Master)
+
+1) Compact Array: an array that has no gap,  i.e., if there are N items in the array (that has size M, where M ≥ N), 
+then only index [0..N-1] are occupied and other indices [N..M-1] should remain empty. I also learned about the various applications 
+that can be done on a Compact(integer) Array. Some of them include:
+
+a) Searching for a specific value v in array A,
+b) Finding the min/max or the k-th smallest/largest value in (static) array A,
+c) Testing for uniqueness and deleting duplicates in array A,
+d) Counting how many time a specific value v appear in array A, and
+e) Set intersection/union between array A and another sorted array B.
+
+I am still trying to master the time complexity and fixed space issue given the fact that the size of a compact array M is not infinite, but a finite
+number. This poses a problem as the maximum size may not be known in advance in many applications.
+
+Array: Fixed-size sequential collection
+Linked List: Dynamic linear collection with nodes
+Stack: LIFO (Last In, First Out) structure
+Queue: FIFO (First In, First Out) structure
+
+2) Intermediate Data Structures (Moderate Difficulty)
+
+Hash Table/Hash Map: Key-value pairs with hash functions
+Binary Tree: Hierarchical structure with at most two children per node
+Binary Search Tree (BST): Ordered binary tree
+
+3) Advanced Data Structures (Challenging for Beginners)
+Heap (Binary Heap)
+Why it's challenging:
+
+- Abstract concept of "heap property" (min-heap vs max-heap)
+Array representation of a tree structure can be confusing
+Implementation of heapify operations requires understanding of tree traversal
+Used in priority queues and heap sort, adding complexity layers
+
+- Trie (Prefix Tree)
+Why it's challenging:
+
+Multi-dimensional tree structure is hard to visualize
+Memory management with character-based nodes
+Recursive thinking required for insertions and searches
+Applications in autocomplete and spell-checkers aren't immediately obvious
+
+- Graph
+Why it's challenging:
+
+- Multiple representations (adjacency matrix, adjacency list, edge list)
+Complex traversal algorithms (BFS, DFS)
+Abstract relationships between vertices and edges
+Real-world applications require domain knowledge
+
+- Balanced Trees (AVL, Red-Black Trees)
+Why it's challenging:
+
+Self-balancing mechanisms are complex
+Rotation operations during insertions/deletions
+Understanding tree height and balance factors
+Implementation requires mastery of regular BST first
+
+- Segment Tree
+Why it's challenging:
+
+Range query optimization concept is abstract
+Tree construction and update operations are recursive
+Memory usage patterns are non-intuitive
+Primarily used in competitive programming, limiting exposure
+
+- Disjoint Set Union (Union-Find)
+Why it's challenging:
+
+Path compression and union by rank optimizations
+Abstract concept of "sets" and their representatives
+Applications in graph algorithms (Kruskal's algorithm)
+Implementation tricks for efficiency aren't obvious
+
+
+- Sorting Algorithms
+Basic Sorting Algorithms (Easier to Master)
+
+Bubble Sort: Simple comparison-based sorting
+Selection Sort: Find minimum and place in correct position
+Insertion Sort: Build sorted array one element at a time
+
+- Intermediate Sorting Algorithms
+
+Merge Sort: Divide and conquer approach
+Quick Sort: Partition-based sorting
+
+Advanced Sorting Algorithms (Challenging for Beginners)
+Heap Sort
+Why it's challenging:
+
+Requires understanding of heap data structure first
+Heapify operations are complex
+In-place sorting with heap property maintenance
+Less intuitive than comparison-based sorts
+
+- Radix Sort
+Why it's challenging:
+
+Non-comparison based sorting concept
+Requires understanding of number bases and digit extraction
+Stable sorting requirement adds complexity
+Limited to specific data types (integers, strings)
+
+- Counting Sort
+Why it's challenging:
+
+Non-comparison based approach is counterintuitive
+Space complexity trade-offs
+Works only with integers in a specific range
+Stable sorting implementation requires extra care
+
+- Bucket Sort
+Why it's challenging:
+
+Requires understanding of distribution assumptions
+Choosing appropriate bucket size and count
+Combination with other sorting algorithms
+Performance depends heavily on input distribution
